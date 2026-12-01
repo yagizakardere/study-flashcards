@@ -2,30 +2,56 @@
 
 A small English-language study app for a Prompt Engineering and Generative AI course. Upload a lecture PDF, optionally specify a topic, then review five questions one at a time. Reveal each answer to see its source page and a supporting quote.
 
-## Run locally on Windows
+## First-time setup on Windows
 
-Install Python 3.12 and [Ollama for Windows](https://ollama.com/download/windows). Start Ollama and download the model once:
+You need an internet connection for the initial downloads. After setup, the app generates cards on your computer. It uses no paid API and requires no Ollama account or API key.
+
+### 1. Download the project
+
+Open the [GitHub repository](https://github.com/yagizakardere/study-flashcards). This repository is private. Sign in with an account that has access. If you received an invitation, accept it first.
+
+Click **Code → Download ZIP**. Extract the ZIP and open the folder that contains `app.py`, `requirements.txt`, and `prompt-engineering-sample.pdf`. In File Explorer, click the address bar, type `powershell`, and press Enter. This opens PowerShell in the project folder.
+
+### 2. Install Python and Ollama
+
+Install [Python 3.12 for Windows](https://www.python.org/downloads/windows/) with the Python launcher, and install [Ollama for Windows](https://ollama.com/download/windows). If PowerShell was open during installation, close it and reopen it from the project folder.
+
+Open **Ollama** from the Windows Start menu. If it asks you to sign up, choose **No thanks, I'll use Ollama locally**. Keep Ollama running in the background. In PowerShell, run this command once and wait for it to finish.
 
 ```powershell
 ollama pull qwen2.5:3b
 ```
 
-From the project directory, set up the Python environment once:
+### 3. Install the Python packages
+
+Run these two commands in the project folder, one at a time. The first creates a local Python environment. The second installs the packages the app needs.
 
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-Launch the app and open the local address printed in the terminal:
+### 4. Start the app
+
+In the same PowerShell window, run the following command.
 
 ```powershell
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-Keep Ollama running during generation. Once the packages and model are installed, generation runs locally without an API key. Stop Streamlit with Ctrl+C.
+Keep PowerShell open while you use the app. If the browser does not open automatically, visit [http://127.0.0.1:8501](http://127.0.0.1:8501).
 
 ## Try a deck
+
+1. In **Lecture PDF**, choose `prompt-engineering-sample.pdf` from the project folder.
+2. Leave the optional focus field blank for the first try and click **Generate flashcards**.
+3. Read the question and click **Show answer** to see the answer and its PDF source. Use **Next card** to continue.
+
+Press **Ctrl+C** in PowerShell to stop the app. The next time you use it, open Ollama, open PowerShell in the project folder, and repeat only the command in step 4.
+
+If `py` is unavailable, check that the Python launcher was installed. If `ollama` is unavailable, reopen PowerShell after installing Ollama. If the app cannot connect to the model, open Ollama and check that `ollama list` includes `qwen2.5:3b`.
+
+### Use your own PDF
 
 Choose a lecture PDF with at least five study points. The upload size limit is 15 MB. Every page is processed, with local RapidOCR text recognition for pages without alphabetic text. Scans can take longer and may contain recognition errors. For long documents, the app ranks excerpts across ten consecutive sections using topic overlap and document word frequencies before passing a selection to the model. Source numbers refer to physical pages in the uploaded PDF, starting at one.
 
