@@ -8,7 +8,7 @@ You need an internet connection for the initial downloads. After setup, the app 
 
 ### 1. Download the project
 
-Open the [GitHub repository](https://github.com/yagizakardere/study-flashcards). This repository is private. Sign in with an account that has access. If you received an invitation, accept it first.
+Open the public [GitHub repository](https://github.com/yagizakardere/study-flashcards). You can download the project without signing in.
 
 Click **Code → Download ZIP**. Extract the ZIP and open the folder that contains `app.py`, `requirements.txt`, and `prompt-engineering-sample.pdf`. In File Explorer, click the address bar, type `powershell`, and press Enter. This opens PowerShell in the project folder.
 
