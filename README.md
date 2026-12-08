@@ -10,7 +10,7 @@ You need an internet connection for the initial downloads. After setup, the app 
 
 Open the public [GitHub repository](https://github.com/yagizakardere/study-flashcards). You can download the project without signing in.
 
-Click **Code → Download ZIP**. Extract the ZIP and open the folder that contains `app.py`, `requirements.txt`, and `generative-ai-spotlight.pdf`. In File Explorer, click the address bar, type `powershell`, and press Enter. This opens PowerShell in the project folder.
+Click **Code → Download ZIP**. Extract the ZIP and open the folder that contains `app.py`, `requirements.txt`, and `sample.pdf`. In File Explorer, click the address bar, type `powershell`, and press Enter. This opens PowerShell in the project folder.
 
 ### 2. Install Python and Ollama
 
@@ -43,9 +43,9 @@ Keep PowerShell open while you use the app. If the browser does not open automat
 
 ## Try a deck
 
-The sample is a scanned copy of the U.S. Government Accountability Office’s two-page [Science & Tech Spotlight: Generative AI](https://www.gao.gov/products/gao-23-106782) (June 2023). It covers how generative AI works, its applications, and its risks. The first run uses local OCR to read both pages.
+You can try the app with the included [sample.pdf](sample.pdf), a two-page scan about how generative AI works, its applications, and its risks. The app uses local OCR to read both pages. [Source document from the U.S. Government Accountability Office](https://www.gao.gov/products/gao-23-106782)
 
-1. In **Lecture PDF**, choose `generative-ai-spotlight.pdf` from the project folder.
+1. In **Lecture PDF**, choose `sample.pdf` from the project folder.
 2. Leave the optional focus field blank for the first try and click **Generate flashcards**.
 3. Read the question and click **Show answer** to see the answer and its PDF source. Use **Next card** to continue.
 
