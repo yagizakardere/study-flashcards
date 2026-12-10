@@ -14,7 +14,15 @@ Click **Code → Download ZIP**. Extract the entire ZIP, then open the folder co
 
 ### 2. Install Python and Ollama
 
-Install Ollama. If it asks you to sign up, choose **No thanks, I'll use Ollama locally**. On Windows with WinGet, the launcher offers to install Python 3.12 if needed. Press **Y** to accept. Otherwise, install Python 3.12 with the Python launcher before continuing. [Python for Windows](https://www.python.org/downloads/windows/) · [Ollama for Windows](https://ollama.com/download/windows)
+If you already have Ollama, skip to the Python instructions below. Otherwise, open **PowerShell** from the Windows Start menu, paste this command, and press **Enter**.
+
+```powershell
+winget install --id Ollama.Ollama --exact --source winget
+```
+
+Wait for the installation to finish. If Windows says it cannot find `winget`, use the [Ollama for Windows installer](https://ollama.com/download/windows). If Ollama asks you to sign up, choose **No thanks, I'll use Ollama locally**.
+
+**Python 3.12** — On Windows with WinGet, the launcher in step 3 offers to install Python if needed. Press **Y** to accept. If WinGet is unavailable, install Python 3.12 with the Python launcher before continuing. [Python for Windows](https://www.python.org/downloads/windows/)
 
 ### 3. Double-click the launcher
 
