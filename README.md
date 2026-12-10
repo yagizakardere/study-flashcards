@@ -14,13 +14,13 @@ Click **Code → Download ZIP**. Extract the entire ZIP, then open the folder co
 
 ### 2. Install Python and Ollama
 
-Install Python 3.12 with the Python launcher and install Ollama. If Ollama asks you to sign up, choose **No thanks, I'll use Ollama locally**. [Python for Windows](https://www.python.org/downloads/windows/) · [Ollama for Windows](https://ollama.com/download/windows)
+Install Ollama. If it asks you to sign up, choose **No thanks, I'll use Ollama locally**. On Windows with WinGet, the launcher offers to install Python 3.12 if needed. Press **Y** to accept. Otherwise, install Python 3.12 with the Python launcher before continuing. [Python for Windows](https://www.python.org/downloads/windows/) · [Ollama for Windows](https://ollama.com/download/windows)
 
 ### 3. Double-click the launcher
 
 Double-click **Start Study Flashcards.bat**. On the first run, the launcher creates the Python environment, installs the packages, and downloads the local model if needed. Wait for the browser to open. If it stays closed, open the URL shown in the launcher window.
 
-Keep the launcher window open while using the app. The usual address is `http://127.0.0.1:8501`. The number after the colon is the port. If another app already uses port 8501, Streamlit can pick a different one, so use the address it prints.
+Keep the launcher window open while using the app. Wait for a URL to appear in that window. The number at the end is the port and can change between launches. If the window says “Press any key to CLOSE”, read the error above it, complete the missing setup step, and run the launcher again.
 
 ## Try a deck
 
