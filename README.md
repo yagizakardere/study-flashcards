@@ -10,36 +10,17 @@ You need an internet connection for the initial downloads. After setup, the app 
 
 Open the public [GitHub repository](https://github.com/yagizakardere/study-flashcards). You can download the project without signing in.
 
-Click **Code → Download ZIP**. Extract the ZIP and open the folder that contains `app.py`, `requirements.txt`, and `sample.pdf`. In File Explorer, click the address bar, type `powershell`, and press Enter. This opens PowerShell in the project folder.
+Click **Code → Download ZIP**. Extract the entire ZIP, then open the folder containing `Start Study Flashcards.bat` and `sample.pdf`.
 
 ### 2. Install Python and Ollama
 
-Install [Python 3.12 for Windows](https://www.python.org/downloads/windows/) with the Python launcher, and install [Ollama for Windows](https://ollama.com/download/windows). If PowerShell was open during installation, close it and reopen it from the project folder.
+Install Python 3.12 with the Python launcher and install Ollama. If Ollama asks you to sign up, choose **No thanks, I'll use Ollama locally**. [Python for Windows](https://www.python.org/downloads/windows/) · [Ollama for Windows](https://ollama.com/download/windows)
 
-Open **Ollama** from the Windows Start menu. If it asks you to sign up, choose **No thanks, I'll use Ollama locally**. Keep Ollama running in the background. In PowerShell, run this command once and wait for it to finish.
+### 3. Double-click the launcher
 
-```powershell
-ollama pull qwen2.5:3b
-```
+Double-click **Start Study Flashcards.bat**. On the first run, the launcher creates the Python environment, installs the packages, and downloads the local model if needed. Wait for the browser to open. If it stays closed, open the URL shown in the launcher window.
 
-### 3. Install the Python packages
-
-Run these two commands in the project folder, one at a time. The first creates a local Python environment. The second installs the packages the app needs.
-
-```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-```
-
-### 4. Start the app
-
-In the same PowerShell window, run the following command.
-
-```powershell
-.\.venv\Scripts\python.exe -m streamlit run app.py
-```
-
-Keep PowerShell open while you use the app. If the browser does not open automatically, visit [http://127.0.0.1:8501](http://127.0.0.1:8501).
+Keep the launcher window open while using the app. The usual address is `http://127.0.0.1:8501`. The number after the colon is the port. If another app already uses port 8501, Streamlit can pick a different one, so use the address it prints.
 
 ## Try a deck
 
@@ -49,9 +30,7 @@ You can try the app with the included [sample.pdf](sample.pdf), a two-page scan 
 2. Leave the optional focus field blank for the first try and click **Generate flashcards**.
 3. Read the question and click **Show answer** to see the answer and its PDF source. Use **Next card** to continue.
 
-Press **Ctrl+C** in PowerShell to stop the app. The next time you use it, open Ollama, open PowerShell in the project folder, and repeat only the command in step 4.
-
-If `py` is unavailable, check that the Python launcher was installed. If `ollama` is unavailable, reopen PowerShell after installing Ollama. If the app cannot connect to the model, open Ollama and check that `ollama list` includes `qwen2.5:3b`.
+Close the launcher window to stop the app. The next time you use it, double-click the same file. If the launcher reports that Ollama could not start, open Ollama from the Windows Start menu and try again.
 
 ### Use your own PDF
 
